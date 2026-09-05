@@ -27,7 +27,7 @@ export function ResolutionTimeChart({ data }: ResolutionTimeChartProps) {
           <XAxis dataKey="category" angle={-45} textAnchor="end" height={80} fontSize={12} />
           <YAxis label={{ value: "Hours", angle: -90, position: "insideLeft" }} />
           <Tooltip
-            formatter={(value, name) => [`${value} hours`, "Average Resolution Time"]}
+            formatter={(value, _name) => [`${value} hours`, "Average Resolution Time"]}
             labelFormatter={(label) => `${label} Defects`}
           />
           <Bar dataKey="avgHours" fill="hsl(var(--chart-1))" name="Avg Resolution Time">
